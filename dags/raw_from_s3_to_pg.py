@@ -154,8 +154,8 @@ with DAG(
         external_dag_id="raw_from_api_to_s3",
         allowed_states=["success"],
         mode="reschedule",
-        timeout=360000,  # длительность работы сенсора
-        poke_interval=60,  # частота проверки
+        timeout=360000,
+        poke_interval=60,
     )
 
     get_and_transfer_raw_data_to_ods_pg = PythonOperator(
