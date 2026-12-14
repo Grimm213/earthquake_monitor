@@ -52,4 +52,4 @@ docker compose up -d
 * `fct_count_day_earthquake` — считает количество землетрясений за день и пишет в витрину `dm.fct_count_day_earthquake`.
 * `fct_avg_day_earthquake` — считает среднюю магнитуду за день и пишет в витрину `dm.fct_avg_day_earthquake`.
 
-![dashboard.png](../../../Pictures/Screenshots/dashboard.png)
+![dashboard.png](dashboard.png)
